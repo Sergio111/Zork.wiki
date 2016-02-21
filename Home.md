@@ -10,7 +10,7 @@ My zork is about a world of magic. You are a student that is studying in a very 
 
 #The map
 
-![](C:\Users\SERGIO\Documents\SERGIO\UNIVERSITAT\PROGRAMACIÓ)
+
 
 The map is based in 9 rooms. You start in the middle one, the Fountain Room. The logical path to follow is The Fountain Room, West Temple, South Temple, The Garden, The Library, North Temple, The Observatory, The Fountain Room, East Temple and finally The Headmaster's Room.
 
